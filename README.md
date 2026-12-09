@@ -17,7 +17,7 @@ ________________________________________<br>
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________
 # Network Topology Diagram
-<img width="868" height="365" alt="733613033-28c3e571-1d13-44b9-baf3-ae88155f2af2" src="https://github.com/user-attachments/assets/db3e2014-4b12-487b-a433-f57cc67d2b46" />
+<img width="1517" height="812" alt="image" src="https://github.com/user-attachments/assets/5707e0e4-372b-43ed-b3aa-7db618ce5917" />
 
 ________________________________________
 # Addressing Table
@@ -118,6 +118,13 @@ ________________________________________<br>
 
 •	Successful pings PC ↔ PC<br>
 <img width="570" height="745" alt="731493386-29c7f504-4c8b-4f19-af52-f9d56c7ffbd1" src="https://github.com/user-attachments/assets/ae633afe-c9a9-4617-bc0d-a456428da064" />
+<img width="735" height="861" alt="image" src="https://github.com/user-attachments/assets/1d697d33-1fcd-498a-8de2-5ddff701ed81" />
+<img width="907" height="582" alt="image" src="https://github.com/user-attachments/assets/3fe1ca5b-73c1-4fa9-9c42-784e4cf0eddc" />
+
+
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/00a30268-57b6-4b76-ac63-ad6d7f10d1b9" />
+
 
 ________________________________________<br>
 # Result
